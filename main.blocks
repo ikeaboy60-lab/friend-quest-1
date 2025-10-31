@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="S-SwX.`Bi0B-jZ_pfxeu">mySprite</variable><variable type="KIND_SpriteKind" id="C4:V~w_nn~KpoJ8O}kEN">Player</variable><variable type="KIND_SpriteKind" id="!a:libN|(G9AiJe`sf}^">Projectile</variable><variable type="KIND_SpriteKind" id="Kc9N;B^XO7#-3Dkr;B8.">Food</variable><variable type="KIND_SpriteKind" id="DEt=oWm0IIFDdw7||6Bz">Enemy</variable></variables><block type="pxt-on-start" id="@(Pz[5fjHfs0vA,yD+Rd" x="34" y="50"><statement name="HANDLER"><block type="variables_set" id=":,rh,%[ux-e4?vkB7B0n"><field name="VAR" id="S-SwX.`Bi0B-jZ_pfxeu">mySprite</field><value name="VALUE"><shadow type="math_number" id="xn#KtB%ySoOBKV}gE;W@"><field name="NUM">0</field></shadow><block type="spritescreate" id="nMC=Gb(Wx}HPe$oGu7zZ"><value name="img"><shadow type="screen_image_picker" id="r|7so#V1u=+?)A[aU[/P"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . 3 . 3 . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . 3 . . . . 
+. . . . . . . . . . . 3 . . . . 
+. . . 3 . . . . . . . . 3 . . . 
+. . . 3 . . . . . . . . 3 . . . 
+. . . 3 . . . . . . . . 3 . . . 
+. . . 3 . . . . . . . 3 . . . . 
+. . . . 3 . . . . . . 3 . . . . 
+. . . . 3 3 . . . . 3 3 . . . . 
+. . . . . 3 3 3 3 3 3 . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="_hag7-Cj@WHzT5?;U0_E"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="story_show_text" id="S.a3rNa/%Y%/X9jT[L7r"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><field name="speed">story.TextSpeed.VerySlow</field><value name="text"><shadow type="text" id="fH95(r@H*o+-rgsr?(-!"><field name="TEXT">Welcome to the game... Press A to start </field></shadow></value><value name="x"><shadow type="math_number" id="=i31?f`+k5kn,$O$2+et"><field name="NUM">50</field></shadow></value><value name="y"><shadow type="math_number" id="zdq8k8*~ws=dUIu(2|EG"><field name="NUM">50</field></shadow></value><value name="foreground"><shadow type="colorindexpicker" id="L=JiXK;+VAV6h]+lg[K{"><field name="index">15</field></shadow></value><value name="background"><shadow type="colorindexpicker" id="*bs3#iq}Lu#vMo]C2g,D"><field name="index">1</field></shadow></value><next><block type="game_control_sprite" id="}j+1/,8+gQ?{UO4/HH.g"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="uIh12aji7$b5[EJel)qf"><field name="VAR" id="S-SwX.`Bi0B-jZ_pfxeu">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="**PxVopTLKGOm[2R}9f%"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="KAD](!`1KC,NnSXjnXb*"><field name="speed">100</field></shadow></value></block></next></block></next></block></statement></block></xml>
